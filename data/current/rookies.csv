@@ -27,9 +27,10 @@
 "Parker Smith",2009-04-17,"LW","Sudbury Wolves",19,3,5,8,0.42,2,0,0,0,0,0
 "Andrew Laurin",2010-04-09,"RW","Ottawa 67's",21,4,3,7,0.33,-9,3,2,1,0,0
 "Oskar Konobelj",2009-05-29,"D","North Bay Battalion",25,2,5,7,0.28,7,0,0,0,0,48
-"Jace Voortman",2010-08-12,"LW","Owen Sound Attack",22,1,6,7,0.32,-4,0,0,0,0,10
-"Max Fransen",2010-03-29,"D","Owen Sound Attack",22,1,6,7,0.32,-10,0,3,0,0,2
+"Jace Voortman",2010-08-12,"LW","Owen Sound Attack",22,1,6,7,0.32,-3,0,0,0,0,10
+"Max Fransen",2010-03-29,"D","Owen Sound Attack",22,1,6,7,0.32,-11,0,3,0,0,2
 "Alexander Milojevic",2009-09-05,"C","Soo Greyhounds",26,4,2,6,0.23,-6,1,1,1,1,4
+"Ty Robar",2009-04-19,"C","Kingston Frontenacs",25,4,2,6,0.24,-4,0,0,0,0,13
 "Jiří Gombár",2009-10-15,"LD","Kitchener Rangers",25,3,3,6,0.24,5,0,0,2,0,8
 "Norman Greene",2009-02-02,"RW","Sudbury Wolves",21,3,3,6,0.29,6,0,0,0,0,6
 "Lucas Nutting",2009-04-05,"D","Flint Firebirds",20,2,4,6,0.3,0,0,4,0,0,0
@@ -37,8 +38,7 @@
 "Drew Bate",2010-05-19,"C","Saginaw Spirit",21,3,2,5,0.24,-4,2,1,0,0,12
 "Eloan Le Gallic",2009-02-06,"C","London Knights",23,3,2,5,0.22,1,0,0,0,0,2
 "Landon Roulston",2010-03-05,"C","Peterborough Petes",14,3,2,5,0.36,3,1,0,0,0,6
-"Ty Robar",2009-04-19,"C","Kingston Frontenacs",25,3,2,5,0.2,-5,0,0,0,0,13
-"Dante D'Andrea",2009-01-22,"D","Kingston Frontenacs",27,2,3,5,0.19,16,0,0,0,0,4
+"Dante D'Andrea",2009-01-22,"D","Kingston Frontenacs",27,2,3,5,0.19,17,0,0,0,0,4
 "Patrik Ula",2009-11-28,"C","Sudbury Wolves",16,2,3,5,0.31,4,0,0,2,0,8
 "Jake Ritson",2009-02-12,"LW","London Knights",24,1,4,5,0.21,0,0,0,1,0,2
 "Carter Lewandowski",2009-06-02,"C","Niagara IceDogs",23,0,5,5,0.22,-6,0,3,0,0,21
@@ -49,7 +49,7 @@
 "Colby Coombe",2009-12-15,"LW","Ottawa 67's",14,0,4,4,0.29,0,0,0,0,0,5
 "Cole Mazzoni",2009-05-12,"LW","Oshawa Generals",20,0,4,4,0.2,-3,0,0,0,0,0
 "Declan McNally",2010-09-28,"D","Barrie Colts",23,0,4,4,0.17,-11,0,1,0,0,12
-"Gavin Christie",2009-04-13,"D","Kingston Frontenacs",24,0,4,4,0.17,5,0,0,0,0,20
+"Gavin Christie",2009-04-13,"D","Kingston Frontenacs",25,0,4,4,0.16,4,0,0,0,0,20
 "Max Lappan",2010-03-17,"D","Niagara IceDogs",24,0,4,4,0.17,-9,0,0,0,0,18
 "Tommy Kut",2009-01-05,"LD","Kitchener Rangers",23,0,4,4,0.17,8,0,0,0,0,8
 "Stepan Stejskal",2009-01-06,"LW","Niagara IceDogs",16,2,1,3,0.19,-4,1,0,0,0,6
@@ -67,7 +67,7 @@
 "Marc Ruggere",2010-09-05,"D","Barrie Colts",18,1,1,2,0.11,-7,0,0,0,0,9
 "A.J. Gladman",2009-01-19,"D","Erie Otters",17,0,2,2,0.12,-2,0,0,0,0,9
 "Jaden Licastro",2010-03-02,"D","Soo Greyhounds",18,0,2,2,0.11,-3,0,0,0,0,11
-"Roman Vanacker",2010-05-08,"LW","Kingston Frontenacs",26,0,2,2,0.08,-9,0,0,0,0,0
+"Roman Vanacker",2010-05-08,"LW","Kingston Frontenacs",27,0,2,2,0.07,-9,0,0,0,0,0
 "Will Mullins",2009-05-14,"RW","Niagara IceDogs",17,0,2,2,0.12,-5,0,1,0,0,2
 "Kyler Lauder",2010-01-15,"LW","Saginaw Spirit",11,1,0,1,0.09,-1,0,0,0,0,2
 "Aiden Mowrey",2009-07-02,"D","Barrie Colts",21,0,1,1,0.05,-2,0,0,0,0,11
@@ -78,6 +78,7 @@
 "Sarvir Jaworski",2009-02-24,"LW","Sarnia Sting",17,0,1,1,0.06,-2,0,0,0,0,2
 "Zack Naish",2009-12-02,"D","Niagara IceDogs",5,0,1,1,0.2,2,0,0,0,0,5
 "Alexandre Saulnier",2010-04-16,"C","North Bay Battalion",6,0,0,0,0,-4,0,0,0,0,0
+"Braydon Sisco",2009-01-15,"RW","Sarnia Sting",1,0,0,0,0,0,0,0,0,0,0
 "Easton Poe",2008-03-06,"D","North Bay Battalion",8,0,0,0,0,-1,0,0,0,0,6
 "Evan Bannister",2010-08-06,"C","Sarnia Sting",1,0,0,0,0,0,0,0,0,0,0
 "Evan Nicholson",2009-04-01,"LW","Kitchener Rangers",11,0,0,0,0,0,0,0,0,0,7
