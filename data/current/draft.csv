@@ -4,12 +4,12 @@
 "Bogdan Yakushevsky","YES",2009-01-16,"6.00",182,"RW","Windsor Spitfires",28,11,20,31,1.11,14,3,3,6,1,0,8
 "Aleks Kulemin","NO",2009-03-20,"6.04",190,"C","Kingston Frontenacs",27,12,14,26,0.96,13,1,4,5,1,1,16
 "Nolan Snyder","NO",2009-04-13,"5.11",180,"RW","Kingston Frontenacs",26,11,15,26,1,1,6,2,8,2,0,4
-"Noah Laus","NO",2009-02-10,"6.01",193,"LW","Soo Greyhounds",28,11,14,25,0.89,8,3,6,9,2,1,8
+"Trevor Daley Jr","YES",2009-07-11,"5.10",182,"C","Soo Greyhounds",29,7,19,26,0.9,11,2,4,6,3,0,18
+"Noah Laus","NO",2009-02-10,"6.01",193,"LW","Soo Greyhounds",29,11,14,25,0.86,6,3,6,9,2,1,10
 "Luca Santala","YES",2009-07-28,"6.03",195,"C","Kitchener Rangers",27,14,10,24,0.89,7,6,1,7,2,1,2
-"Ryerson Edgar","NO",2009-07-30,"5.10",165,"C","Niagara IceDogs",25,11,13,24,0.96,-10,4,7,11,1,0,21
-"Trevor Daley Jr","YES",2009-07-11,"5.10",182,"C","Soo Greyhounds",28,7,17,24,0.86,10,2,4,6,3,0,16
+"Ryerson Edgar","NO",2009-07-30,"5.10",165,"C","Niagara IceDogs",26,11,13,24,0.92,-9,4,7,11,1,0,21
 "Max Delisle","NO",2009-07-06,"6.01",184,"C","Owen Sound Attack",26,10,13,23,0.88,4,2,7,9,0,0,25
-"Cam Warren","NO",2009-05-07,"5.10",168,"C","North Bay Battalion",24,8,15,23,0.96,4,5,1,6,1,0,6
+"Cam Warren","NO",2009-05-07,"5.10",168,"C","North Bay Battalion",25,8,15,23,0.92,2,5,1,6,1,0,10
 "Cooper McAslan","YES",2009-03-16,"6.03",190,"D","London Knights",26,5,18,23,0.88,13,1,5,6,1,1,23
 "David Buchman","YES",2009-07-01,"5.11",182,"D","Brantford Bulldogs",27,5,18,23,0.85,7,0,8,8,1,0,18
 "John McLaughlin","NO",2009-08-14,"6.00",185,"C","Windsor Spitfires",26,12,10,22,0.85,-2,2,4,6,3,0,12
@@ -17,21 +17,21 @@
 "Tyler Hinde","YES",2009-06-23,"6.03",173,"C","Oshawa Generals",26,10,11,21,0.81,0,1,2,3,0,0,9
 "Levi Harper","NO",2008-10-03,"6.00",185,"D","Saginaw Spirit",20,4,16,20,1,3,1,4,5,1,0,28
 "Jaakko Wycisk","NO",2009-03-16,"6.02",206,"C","Guelph Storm",25,8,11,19,0.76,7,0,4,4,2,0,8
-"Broden McArthur","YES",2009-02-24,"5.11",190,"D","Erie Otters",27,6,13,19,0.7,-6,1,5,6,1,0,17
-"Dmitry Savin","YES",2009-04-14,"6.03",190,"C","North Bay Battalion",25,7,10,17,0.68,11,2,3,5,1,0,8
+"Broden McArthur","YES",2009-02-24,"5.11",190,"D","Erie Otters",28,6,13,19,0.68,-6,1,5,6,1,0,17
+"Dmitry Savin","YES",2009-04-14,"6.03",190,"C","North Bay Battalion",26,7,10,17,0.65,9,2,3,5,1,0,8
 "Adam Nemec","YES",2009-07-28,"6.01",175,"LW","Brantford Bulldogs",27,7,9,16,0.59,-6,2,3,5,1,0,4
 "Max Brocklehurst","NO",2008-12-30,"5.09",170,"RW","Windsor Spitfires",28,6,10,16,0.57,-4,3,2,5,0,0,15
 "Mason Walker","NO",2008-11-26,"5.11",169,"LW","Sudbury Wolves",26,5,11,16,0.62,0,1,3,4,0,1,11
+"Ryan Kaczynski","NO",2009-07-08,"6.03",190,"LW","Soo Greyhounds",19,9,6,15,0.79,5,3,0,3,1,0,6
 "Brenner Lammens","NO",2009-09-13,"6.01",195,"C","Owen Sound Attack",27,8,7,15,0.56,-8,2,1,3,2,0,45
+"Michael Tang","YES",2009-04-15,"6.01",170,"RW","Barrie Colts",29,6,9,15,0.52,-13,1,5,6,1,0,10
 "Jeremy Freeman","NO",2009-07-07,"5.09",178,"LW","Owen Sound Attack",22,5,10,15,0.68,5,2,2,4,1,0,6
 "Brock Chitaroni","NO",2009-01-27,"6.00",188,"RW","Ottawa 67's",26,4,11,15,0.58,-11,0,4,4,0,0,8
-"Peter Green","NO",2009-07-21,"6.00",190,"D","Brampton Steelheads",25,1,14,15,0.6,-1,0,5,5,0,0,31
-"Ryan Kaczynski","NO",2009-07-08,"6.03",190,"LW","Soo Greyhounds",18,8,6,14,0.78,6,3,0,3,1,0,6
-"Keaton Ardagh","NO",2009-07-08,"6.00",163,"RW","Brampton Steelheads",22,7,7,14,0.64,-5,2,4,6,0,1,8
+"Peter Green","NO",2009-07-21,"6.00",190,"D","Brampton Steelheads",26,1,14,15,0.58,-2,0,5,5,0,0,33
+"Keaton Ardagh","NO",2009-07-08,"6.00",163,"RW","Brampton Steelheads",23,7,7,14,0.61,-6,2,4,6,0,1,10
 "Tyler Martyniuk","NO",2008-12-31,"6.01",200,"D","Saginaw Spirit",27,1,13,14,0.52,1,0,5,5,0,0,29
-"Michael Tang","YES",2009-04-15,"6.01",170,"RW","Barrie Colts",28,5,8,13,0.46,-12,0,4,4,1,0,10
-"Carter Beauchesne","YES",2009-02-09,"6.00",185,"LW","Flint Firebirds",25,2,11,13,0.52,5,0,1,1,0,0,19
-"Sebastian Mogull","NO",2008-12-12,"6.01",185,"RW","Barrie Colts",27,8,4,12,0.44,-15,4,0,4,1,0,8
+"Carter Beauchesne","YES",2009-02-09,"6.00",185,"LW","Flint Firebirds",26,2,11,13,0.5,7,0,1,1,0,0,19
+"Sebastian Mogull","NO",2008-12-12,"6.01",185,"RW","Barrie Colts",28,8,4,12,0.43,-15,4,0,4,1,0,8
 "Timo Kazda","NO",2008-10-04,"6.01",193,"RW","Guelph Storm",22,5,7,12,0.55,5,1,5,6,1,0,10
 "Kohyn Eshkawkogan","NO",2008-11-19,"5.10",179,"D","Ottawa 67's",26,1,11,12,0.46,-8,0,5,5,0,0,20
 "Mark Pape","NO",2009-01-24,"6.00",178,"LW","Oshawa Generals",25,7,4,11,0.44,-9,0,0,0,0,0,26
@@ -40,45 +40,45 @@
 "Ty Bergeron","YES",2009-05-26,"6.01",200,"LW","Windsor Spitfires",28,4,7,11,0.39,-4,1,1,2,1,0,8
 "Jesse Debruyn","YES",2009-02-03,"6.00",196,"D","Windsor Spitfires",28,2,9,11,0.39,-4,1,6,7,0,0,21
 "Aleksandr Sementsov","YES",2009-08-25,"5.10",180,"LW","Brantford Bulldogs",11,6,4,10,0.91,0,3,1,4,1,0,2
-"Charlie Murata","NO",2009-02-15,"6.00",190,"RW","Flint Firebirds",25,6,4,10,0.4,-3,1,0,1,0,0,12
+"Charlie Murata","NO",2009-02-15,"6.00",190,"RW","Flint Firebirds",26,6,4,10,0.38,-4,1,0,1,0,0,12
 "Sam Roberts","NO",2009-05-21,"6.03",186,"RW","Brantford Bulldogs",24,5,5,10,0.42,-4,0,1,1,0,0,23
 "Kane Barch","YES",2009-03-13,"6.00",192,"C","London Knights",26,3,7,10,0.38,-5,1,0,1,1,0,25
 "Matthew Henderson","NO",2009-03-20,"6.00",175,"D","Kingston Frontenacs",28,2,8,10,0.36,0,0,0,0,1,0,9
-"Matthew Perreault","NO",2009-07-28,"6.00",178,"D","Peterborough Petes",27,1,9,10,0.37,7,0,4,4,0,0,18
+"Matthew Perreault","NO",2009-07-28,"6.00",178,"D","Peterborough Petes",28,1,9,10,0.36,6,0,4,4,0,0,18
 "Alex Forrest","YES",2009-06-11,"5.11",157,"LD","Kitchener Rangers",27,0,10,10,0.37,5,0,2,2,0,0,16
 "Reid Hayes","YES",2009-07-16,"6.00",184,"RW","Ottawa 67's",26,5,4,9,0.35,-16,2,1,3,1,0,2
 "Genc Ula","NO",2008-10-26,"6.01",198,"D","Sudbury Wolves",26,5,3,8,0.31,-1,3,0,3,2,0,45
 "Abe Barnett","NO",2008-09-21,"6.02",198,"D","Brantford Bulldogs",25,3,5,8,0.32,6,0,0,0,0,1,6
 "Luca Blonda","NO",2008-11-25,"5.10",188,"D","Sudbury Wolves",25,3,5,8,0.32,5,0,2,2,0,0,15
 "Parker Smith","YES",2009-04-17,"5.09",175,"LW","Sudbury Wolves",19,3,5,8,0.42,2,0,0,0,0,0,0
-"Carter Kunopaski","NO",2009-02-14,"6.01",207,"D","North Bay Battalion",24,1,7,8,0.33,11,0,0,0,0,1,38
+"Carter Kunopaski","NO",2009-02-14,"6.01",207,"D","North Bay Battalion",25,1,7,8,0.32,8,0,0,0,0,1,38
 "Jonas Gulbrandsen","NO",2008-10-14,"6.06",220,"C","Sarnia Sting",26,4,3,7,0.27,-9,0,0,0,0,0,27
 "Carter Kucher","NO",2008-12-14,"6.04",212,"D","Guelph Storm",23,3,4,7,0.3,-1,0,0,0,1,0,57
-"Jake Murray","NO",2009-02-26,"6.01",195,"C","Erie Otters",26,2,5,7,0.27,-12,0,0,0,0,0,32
+"Lucas Nutting","YES",2009-04-05,"5.11",185,"D","Flint Firebirds",21,3,4,7,0.33,2,0,4,4,0,0,0
+"Jake Murray","NO",2009-02-26,"6.01",195,"C","Erie Otters",27,2,5,7,0.26,-12,0,0,0,0,0,34
 "Oskar Konobelj","YES",2009-05-29,"6.04",192,"D","North Bay Battalion",25,2,5,7,0.28,7,0,0,0,0,0,48
-"Alexander Milojevic","YES",2009-09-05,"5.11",195,"C","Soo Greyhounds",26,4,2,6,0.23,-6,1,1,2,1,1,4
+"Alexander Milojevic","YES",2009-09-05,"5.11",195,"C","Soo Greyhounds",27,4,2,6,0.22,-7,1,1,2,1,1,4
 "Ty Robar","YES",2009-04-19,"6.00",186,"C","Kingston Frontenacs",25,4,2,6,0.24,-4,0,0,0,0,0,13
 "Norman Greene","YES",2009-02-02,"6.01",183,"RW","Sudbury Wolves",21,3,3,6,0.29,6,0,0,0,0,0,6
 "Cody Costello","NO",2009-04-22,"6.02",179,"LD","Oshawa Generals",23,2,4,6,0.26,4,0,1,1,0,0,6
-"Lucas Nutting","YES",2009-04-05,"5.11",185,"D","Flint Firebirds",20,2,4,6,0.3,0,0,4,4,0,0,0
 "Caden Bell","YES",2009-01-15,"5.11",170,"D","Owen Sound Attack",27,1,5,6,0.22,-9,0,1,1,0,0,4
 "Eloan Le Gallic","YES",2009-02-06,"6.01",165,"C","London Knights",23,3,2,5,0.22,1,0,0,0,0,0,2
 "Dante D'Andrea","YES",2009-01-22,"6.01",180,"D","Kingston Frontenacs",27,2,3,5,0.19,17,0,0,0,0,0,4
 "Jax Pereira","NO",2009-05-06,"5.11",175,"C","North Bay Battalion",17,2,3,5,0.29,2,0,0,0,0,0,8
 "Jake Ritson","YES",2009-02-12,"6.01",190,"LW","London Knights",24,1,4,5,0.21,0,0,0,0,1,0,2
-"Blake Munnings","NO",2009-01-23,"6.00",193,"LD","Niagara IceDogs",22,0,5,5,0.23,-7,0,0,0,0,0,14
-"Carter Lewandowski","YES",2009-06-02,"6.03",186,"C","Niagara IceDogs",23,0,5,5,0.22,-6,0,3,3,0,0,21
+"Blake Munnings","NO",2009-01-23,"6.00",193,"LD","Niagara IceDogs",23,0,5,5,0.22,-8,0,0,0,0,0,16
+"Carter Lewandowski","YES",2009-06-02,"6.03",186,"C","Niagara IceDogs",24,0,5,5,0.21,-6,0,3,3,0,0,21
 "Brayden Bennett","NO",2009-02-05,"6.00",193,"C","Sudbury Wolves",15,4,0,4,0.27,1,1,0,1,1,0,6
-"Christian Colosimo","NO",2008-12-01,"6.05",220,"D","Niagara IceDogs",13,2,2,4,0.31,0,0,0,0,0,0,34
-"Anton Gesink","YES",2009-05-02,"6.02",179,"RW","Erie Otters",16,1,3,4,0.25,0,0,0,0,0,0,10
+"Christian Colosimo","NO",2008-12-01,"6.05",220,"D","Niagara IceDogs",14,2,2,4,0.29,0,0,0,0,0,0,36
+"Anton Gesink","YES",2009-05-02,"6.02",179,"RW","Erie Otters",17,1,3,4,0.24,0,0,0,0,0,0,10
 "Gensen Geldart","NO",2009-05-05,"6.02",180,"C","Saginaw Spirit",24,1,3,4,0.17,-6,0,1,1,0,0,2
 "Cole Mazzoni","YES",2009-05-12,"6.03",193,"LW","Oshawa Generals",20,0,4,4,0.2,-3,0,0,0,0,0,0
 "Gavin Christie","YES",2009-04-13,"6.02",181,"D","Kingston Frontenacs",25,0,4,4,0.16,4,0,0,0,0,0,20
 "Kade Meyer","NO",2008-11-05,"5.08",190,"D","Saginaw Spirit",26,0,4,4,0.15,1,0,0,0,0,0,25
 "Tommy Kut","YES",2009-01-05,"6.03",224,"LD","Kitchener Rangers",23,0,4,4,0.17,8,0,0,0,0,0,8
-"Jonah McCormick","NO",2008-10-08,"6.02",200,"LW","Barrie Colts",18,2,1,3,0.17,-12,0,0,0,0,0,24
-"Stepan Stejskal","YES",2009-01-06,"6.00",165,"LW","Niagara IceDogs",16,2,1,3,0.19,-4,1,0,1,0,0,6
-"Cam Anderson","YES",2009-06-16,"6.04",221,"RW","Soo Greyhounds",23,1,2,3,0.13,-5,0,0,0,0,0,16
+"Jonah McCormick","NO",2008-10-08,"6.02",200,"LW","Barrie Colts",19,2,1,3,0.16,-13,0,0,0,0,0,24
+"Stepan Stejskal","YES",2009-01-06,"6.00",165,"LW","Niagara IceDogs",17,2,1,3,0.18,-4,1,0,1,0,0,6
+"Cam Anderson","YES",2009-06-16,"6.04",221,"RW","Soo Greyhounds",24,1,2,3,0.13,-4,0,0,0,0,0,18
 "Grant Yingst","YES",2009-01-18,"6.01",208,"RW","Oshawa Generals",14,1,2,3,0.21,1,0,0,0,0,0,0
 "Hudson Leenders","YES",2009-02-01,"6.01",185,"LW","Saginaw Spirit",22,1,2,3,0.14,-8,1,0,1,0,0,8
 "Kaden Aucoin","NO",2009-08-14,"6.02",185,"D","Sarnia Sting",23,1,2,3,0.13,-16,0,0,0,0,0,38
@@ -89,15 +89,15 @@
 "Lucas DeMiglio","NO",2008-10-26,"6.00",165,"LW","Brampton Steelheads",20,2,0,2,0.1,-7,0,0,0,0,0,15
 "Adam Kelly","NO",2008-09-19,"6.00",185,"RW","Kingston Frontenacs",10,1,1,2,0.2,-8,0,0,0,0,0,2
 "Jack Johnson","YES",2009-04-21,"6.03",198,"D","Ottawa 67's",21,1,1,2,0.1,-2,0,0,0,0,1,15
-"Lincoln Edwards","YES",2009-09-12,"5.10",172,"LW","North Bay Battalion",18,1,1,2,0.11,1,0,0,0,1,0,10
+"Lincoln Edwards","YES",2009-09-12,"5.10",172,"LW","North Bay Battalion",19,1,1,2,0.11,2,0,0,0,1,0,10
 "Max Calce","NO",2009-06-11,"6.01",194,"C","Brantford Bulldogs",2,1,1,2,1,-2,1,1,2,0,0,0
-"A.J. Gladman","YES",2009-01-19,"6.06",225,"D","Erie Otters",17,0,2,2,0.12,-2,0,0,0,0,0,9
+"A.J. Gladman","YES",2009-01-19,"6.06",225,"D","Erie Otters",18,0,2,2,0.11,-2,0,0,0,0,0,9
 "Jacob Lukes","NO",2009-05-22,"6.00",175,"C","Kitchener Rangers",13,0,2,2,0.15,4,0,0,0,0,0,0
 "Lucas Balanyk","NO",2009-05-09,"5.09",173,"RW","Ottawa 67's",12,0,2,2,0.17,-5,0,0,0,0,0,2
-"Will Mullins","YES",2009-05-14,"6.00",179,"RW","Niagara IceDogs",17,0,2,2,0.12,-5,0,1,1,0,0,2
+"Will Mullins","YES",2009-05-14,"6.00",179,"RW","Niagara IceDogs",18,0,2,2,0.11,-5,0,1,1,0,0,2
 "Drew Roscoe","NO",2009-03-05,"6.08",205,"D","Saginaw Spirit",9,1,0,1,0.11,2,0,0,0,0,0,6
 "Ian Robinson","NO",2008-10-07,"6.03",191,"C","Kitchener Rangers",23,1,0,1,0.04,-2,0,0,0,1,0,18
-"Aiden Mowrey","YES",2009-07-02,"6.04",210,"D","Barrie Colts",21,0,1,1,0.05,-2,0,0,0,0,0,11
+"Aiden Mowrey","YES",2009-07-02,"6.04",210,"D","Barrie Colts",22,0,1,1,0.05,-1,0,0,0,0,0,11
 "Hayden Martin","YES",2009-02-27,"6.01",185,"D","Guelph Storm",7,0,1,1,0.14,1,0,1,1,0,0,0
 "Ian Inskip","YES",2009-02-05,"6.02",195,"LW","Windsor Spitfires",11,0,1,1,0.09,0,0,0,0,0,0,0
 "Logan Massimi","YES",2009-01-05,"6.00",174,"RD","Kitchener Rangers",15,0,1,1,0.07,-5,0,0,0,0,0,0
@@ -107,5 +107,7 @@
 "Evan Nicholson","YES",2009-04-01,"5.10",173,"LW","Kitchener Rangers",11,0,0,0,0,0,0,0,0,0,0,7
 "Gleb Olkhovik","YES",2009-02-19,"6.03",195,"LW","Barrie Colts",6,0,0,0,0,-1,0,0,0,0,0,0
 "Karsten Barbeau","YES",2009-03-09,"6.03",195,"LW","Soo Greyhounds",6,0,0,0,0,0,0,0,0,0,0,4
+"Kieran Raynor","YES",2009-03-22,"5.10",175,"C","Peterborough Petes",1,0,0,0,0,0,0,0,0,0,0,0
 "Nathan Hauad","NO",2008-09-23,"6.01",185,"RW","Brantford Bulldogs",3,0,0,0,0,-3,0,0,0,0,0,0
-"Rocco Olek","YES",2009-07-07,"6.03",190,"RW","Barrie Colts",13,0,0,0,0,-6,0,0,0,0,0,0
+"Rocco Olek","YES",2009-07-07,"6.03",190,"RW","Barrie Colts",14,0,0,0,0,-7,0,0,0,0,0,0
+"Zack Forwell","NO",2009-03-23,"5.08",170,"C","Erie Otters",1,0,0,0,0,0,0,0,0,0,0,0
