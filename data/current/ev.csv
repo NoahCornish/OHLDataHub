@@ -69,6 +69,7 @@
 "Levi Harper",2008-10-03,"D","Saginaw Spirit",27,5,14,19,0.7,66
 "Evan Van Gorp",2006-05-18,"LW","London Knights",33,10,8,18,0.55,95
 "Josh Bonnyman",2007-07-05,"RW","Flint Firebirds",32,10,8,18,0.56,100
+"Liam Beamish",2007-01-04,"C","Erie Otters",31,10,8,18,0.58,75
 "Noah Read",2007-01-06,"LW","Niagara IceDogs",27,9,9,18,0.67,90
 "Luca Romano",2007-06-25,"C","Kitchener Rangers",32,8,10,18,0.56,47
 "Ryder Carey",2008-08-02,"RW","North Bay Battalion",33,8,10,18,0.55,72
@@ -82,7 +83,6 @@
 "Stepan Kuryachenkov",2008-07-16,"LW","Brampton Steelheads",34,11,6,17,0.5,74
 "William Schneid",2007-05-10,"RW","Barrie Colts",35,11,6,17,0.49,61
 "Cole Zurawski",2008-02-06,"RW","Kingston Frontenacs",31,10,7,17,0.55,61
-"Liam Beamish",2007-01-04,"C","Erie Otters",31,10,7,17,0.55,74
 "Xavier Tessier",2008-05-09,"C","Flint Firebirds",31,9,8,17,0.55,94
 "Brenner Lammens",2009-09-13,"C","Owen Sound Attack",34,8,9,17,0.5,71
 "Cullen McCrate",2007-04-18,"D","Brantford Bulldogs",25,8,9,17,0.68,81
@@ -127,7 +127,7 @@
 "Jack Torr",2008-07-29,"C","Erie Otters",33,8,5,13,0.39,87
 "James McMurray",2007-06-15,"LW","Peterborough Petes",30,8,5,13,0.43,100
 "Jeremy Martin",2007-02-06,"LW","Soo Greyhounds",32,8,5,13,0.41,87
-"Kase Kamzik",2008-04-15,"RW","Erie Otters",34,8,5,13,0.38,93
+"Evan Headrick",2008-01-08,"RW","Erie Otters",33,7,6,13,0.39,57
 "Michal Svrcek",2007-01-26,"LW","Windsor Spitfires",32,7,6,13,0.41,65
 "Adam Nemec",2009-07-28,"LW","Brantford Bulldogs",34,6,7,13,0.38,68
 "Jan Chovan",2007-01-09,"C","Sudbury Wolves",29,6,7,13,0.45,54
@@ -140,7 +140,7 @@
 "Tyler Challenger",2008-04-13,"LW","Sarnia Sting",36,4,9,13,0.36,72
 "Jakub Winkelhofer",2007-01-12,"D","Soo Greyhounds",35,3,10,13,0.37,81
 "Julius Saari",2007-03-07,"D","Erie Otters",31,2,11,13,0.42,93
-"Evan Headrick",2008-01-08,"RW","Erie Otters",33,7,5,12,0.36,55
+"Kase Kamzik",2008-04-15,"RW","Erie Otters",34,8,4,12,0.35,92
 "Brady Smith",2007-04-12,"C","Soo Greyhounds",26,6,6,12,0.46,92
 "Chase Gaughan",2008-07-17,"RW","Sarnia Sting",36,6,6,12,0.33,80
 "Hamza Havusic",2008-07-03,"RW","Windsor Spitfires",33,6,6,12,0.36,86
@@ -428,9 +428,7 @@
 "Chase Sewell",2009-09-09,"D","Sarnia Sting",19,0,0,0,0,NA
 "Elijah Chavez",2008-09-15,"LW","Peterborough Petes",4,0,0,0,0,NA
 "Ethan Cava",2009-07-29,"C","Oshawa Generals",1,0,0,0,0,NA
-"Ethan Chen",2007-10-19,"RW","Brantford Bulldogs",4,0,0,0,0,NA
 "Evan Nicholson",2009-04-01,"LW","Kitchener Rangers",15,0,0,0,0,NA
-"Finn Ellery",2010-10-21,"C","Brantford Bulldogs",1,0,0,0,0,NA
 "Gleb Olkhovik",2009-02-19,"LW","Barrie Colts",6,0,0,0,0,NA
 "Hannu Packalen",2010-02-15,"C","Ottawa 67's",4,0,0,0,0,NA
 "Hayden Martin",2009-02-27,"D","Guelph Storm",13,0,0,0,0,0
