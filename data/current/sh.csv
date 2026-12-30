@@ -14,7 +14,7 @@
 "Andrew Robinson",2008-01-08,"D","Windsor Spitfires",28,1,2,3,0.11,12
 "Caden Harvey",2008-02-13,"RW","Windsor Spitfires",32,1,2,3,0.09,9
 "Jake Murray",2009-02-26,"C","Erie Otters",34,1,2,3,0.09,43
-"Aleks Kulemin",2009-03-20,"C","Kingston Frontenacs",35,2,0,2,0.06,5
+"Aleks Kulemin",2009-03-20,"C","Kingston Frontenacs",36,2,0,2,0.06,5
 "Brock Chitaroni",2009-01-27,"RW","Ottawa 67's",33,2,0,2,0.06,12
 "Brody Pepoy",2008-05-16,"RW","Saginaw Spirit",35,2,0,2,0.06,7
 "Mason Walker",2008-11-26,"LW","Sudbury Wolves",33,2,0,2,0.06,11
@@ -27,7 +27,7 @@
 "Linus Funck",2007-05-10,"D","Oshawa Generals",34,1,1,2,0.06,12
 "Nolan Snyder",2009-04-13,"RW","Kingston Frontenacs",34,1,1,2,0.06,5
 "Owen Griffin",2007-04-08,"C","Guelph Storm",33,1,1,2,0.06,3
-"Robin Kuzma",2008-01-29,"LW","Kingston Frontenacs",36,1,1,2,0.06,7
+"Robin Kuzma",2008-01-29,"LW","Kingston Frontenacs",37,1,1,2,0.05,7
 "Travis Hayes",2007-09-03,"RW","Soo Greyhounds",36,1,1,2,0.06,6
 "Tyler Hopkins",2007-01-23,"C","Guelph Storm",27,1,1,2,0.07,6
 "Vladimir Provorov",2008-02-09,"C","Sudbury Wolves",32,1,1,2,0.06,11
@@ -51,7 +51,6 @@
 "Easton Walos",2008-12-28,"C","Sarnia Sting",37,1,0,1,0.03,2
 "Ethan Czata",2007-05-29,"C","Guelph Storm",31,1,0,1,0.03,3
 "Evgeny Dubrovtsev",2008-03-18,"C","North Bay Battalion",33,1,0,1,0.03,3
-"Geno Carcone",2006-11-14,"LW","Brampton Steelheads",34,1,0,1,0.03,4
 "Haeden Ellis",2007-03-07,"C","Kitchener Rangers",35,1,0,1,0.03,4
 "Hudson Chitaroni",2007-08-22,"LW","Sudbury Wolves",18,1,0,1,0.06,8
 "Jaakko Wycisk",2009-03-16,"C","Guelph Storm",34,1,0,1,0.03,4
@@ -75,7 +74,7 @@
 "Ryland Cunningham",2008-06-28,"LW","Flint Firebirds",34,1,0,1,0.03,6
 "Weston Cameron",2008-01-01,"C","Brampton Steelheads",35,1,0,1,0.03,10
 "William Schneid",2007-05-10,"RW","Barrie Colts",36,1,0,1,0.03,3
-"Zach Houben",2007-02-01,"C","Ottawa 67's",31,1,0,1,0.03,20
+"Zach Houben",2007-02-01,"C","Ottawa 67's",32,1,0,1,0.03,20
 "A.J. Gladman",2009-01-19,"D","Erie Otters",24,0,1,1,0.04,50
 "Alexander Bilecki",2008-05-09,"LD","Kitchener Rangers",33,0,1,1,0.03,3
 "Blake Barnes",2006-07-31,"LD","Niagara IceDogs",29,0,1,1,0.03,8
@@ -93,7 +92,7 @@
 "Hudson Martin",2007-06-20,"D","Sudbury Wolves",34,0,1,1,0.03,8
 "Jace Voortman",2010-08-12,"LW","Owen Sound Attack",30,0,1,1,0.03,7
 "Jackson Marthaler",2008-02-10,"D","Oshawa Generals",35,0,1,1,0.03,17
-"Jaiden Newton",2007-10-13,"C","Ottawa 67's",30,0,1,1,0.03,33
+"Jaiden Newton",2007-10-13,"C","Ottawa 67's",31,0,1,1,0.03,33
 "James Paul",2007-10-27,"D","Flint Firebirds",34,0,1,1,0.03,9
 "Jay Nimchonok",2010-10-01,"RD","Brampton Steelheads",17,0,1,1,0.06,33
 "Jet Kwajah",2008-03-13,"D","Brantford Bulldogs",31,0,1,1,0.03,5
@@ -110,7 +109,7 @@
 "Peter Green",2009-07-21,"D","Brampton Steelheads",34,0,1,1,0.03,6
 "Rowan Topp",2006-04-02,"D","Guelph Storm",31,0,1,1,0.03,8
 "Sebastian Dell'Elce",2007-03-09,"LD","Niagara IceDogs",28,0,1,1,0.04,12
-"Tomas Pobezal",2006-09-18,"C","Kingston Frontenacs",35,0,1,1,0.03,3
+"Tomas Pobezal",2006-09-18,"C","Kingston Frontenacs",36,0,1,1,0.03,3
 "Troy Patton",2008-06-12,"C","Brampton Steelheads",30,0,1,1,0.03,8
 "Wesley Royston",2007-11-22,"RW","Guelph Storm",35,0,1,1,0.03,14
 "Aaron Enright",2007-03-28,"D","North Bay Battalion",29,0,0,0,0,0
@@ -133,7 +132,7 @@
 "Alex Carscadden",2008-01-13,"C","Guelph Storm",28,0,0,0,0,0
 "Alex Forrest",2009-06-11,"LD","Kitchener Rangers",34,0,0,0,0,0
 "Alex Masotti",2008-06-19,"D","Erie Otters",1,0,0,0,0,NA
-"Alex McLean",2008-08-08,"C","Kingston Frontenacs",34,0,0,0,0,0
+"Alex McLean",2008-08-08,"C","Kingston Frontenacs",35,0,0,0,0,0
 "Alex Misiak",2007-06-22,"LW","Kingston Frontenacs",34,0,0,0,0,0
 "Alex Taylor",2009-01-14,"RW","Owen Sound Attack",13,0,0,0,0,0
 "Alexander Hage",2008-02-05,"RW","Niagara IceDogs",28,0,0,0,0,0
@@ -157,7 +156,7 @@
 "Braeden Van Gelder",2007-06-16,"D","Guelph Storm",22,0,0,0,0,0
 "Braidy Wassilyn",2008-05-28,"LW","Saginaw Spirit",35,0,0,0,0,0
 "Brayden Bennett",2009-02-05,"C","Sudbury Wolves",23,0,0,0,0,0
-"Brayden Krawczyk",2008-02-14,"C","Ottawa 67's",32,0,0,0,0,0
+"Brayden Krawczyk",2008-02-14,"C","Ottawa 67's",33,0,0,0,0,0
 "Brayden Lappalainen",2009-04-27,"LW","Brantford Bulldogs",32,0,0,0,0,0
 "Braydon McCallum",2006-05-03,"RW","Peterborough Petes",30,0,0,0,0,0
 "Braydon Sisco",2009-01-15,"RW","Sarnia Sting",5,0,0,0,0,0
@@ -393,7 +392,7 @@
 "Paul Schuster",2009-07-26,"RW","Erie Otters",27,0,0,0,0,0
 "Pierce Mbuyi",2008-04-17,"LW","Owen Sound Attack",35,0,0,0,0,0
 "Reed Gee",2006-03-12,"D","Brampton Steelheads",16,0,0,0,0,0
-"Reid Hayes",2009-07-16,"RW","Ottawa 67's",33,0,0,0,0,0
+"Reid Hayes",2009-07-16,"RW","Ottawa 67's",34,0,0,0,0,0
 "Rene Van Bommel",2006-05-14,"C","North Bay Battalion",31,0,0,0,0,0
 "Rocco Olek",2009-07-07,"RW","Barrie Colts",21,0,0,0,0,0
 "Roman Andreev",2010-07-10,"RW","Kitchener Rangers",14,0,0,0,0,NA
@@ -414,7 +413,7 @@
 "Shamar Moses",2007-05-06,"RW","North Bay Battalion",33,0,0,0,0,0
 "Shawn Costello",2007-01-20,"C","Windsor Spitfires",27,0,0,0,0,0
 "Simon Katolicky",2008-07-24,"RW","Sarnia Sting",33,0,0,0,0,0
-"Spencer Bowes",2007-09-19,"C","Ottawa 67's",33,0,0,0,0,0
+"Spencer Bowes",2007-09-19,"C","Ottawa 67's",34,0,0,0,0,0
 "Spencer Evans",2006-05-12,"D","Soo Greyhounds",29,0,0,0,0,0
 "Stepan Stejskal",2009-01-06,"LW","Niagara IceDogs",24,0,0,0,0,0
 "Tanner Adams",2010-06-03,"RW","Sudbury Wolves",6,0,0,0,0,0
@@ -430,7 +429,7 @@
 "Tristen Trevino",2006-07-06,"D","Erie Otters",35,0,0,0,0,0
 "Ty Bergeron",2009-05-26,"LW","Windsor Spitfires",35,0,0,0,0,0
 "Ty Henry",2006-07-19,"D","Erie Otters",31,0,0,0,0,0
-"Ty Robar",2009-04-19,"C","Kingston Frontenacs",33,0,0,0,0,0
+"Ty Robar",2009-04-19,"C","Kingston Frontenacs",34,0,0,0,0,0
 "Tyler Cooper",2009-12-06,"C","Brampton Steelheads",33,0,0,0,0,0
 "Tyler Martyniuk",2008-12-31,"D","Saginaw Spirit",35,0,0,0,0,0
 "Ulysses Lombardi",2008-07-02,"C","Erie Otters",32,0,0,0,0,0
