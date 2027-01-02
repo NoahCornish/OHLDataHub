@@ -38,7 +38,7 @@
 "Aleksandr Sementsov","YES",2009-08-25,"5.10",180,"LW","Brantford Bulldogs",20,9,7,16,0.8,-3,5,2,7,1,0,9
 "Timo Kazda","NO",2008-10-04,"6.01",193,"RW","Guelph Storm",27,8,8,16,0.59,4,2,5,7,1,0,12
 "Parker Smith","YES",2009-04-17,"5.09",175,"LW","Sudbury Wolves",28,6,10,16,0.57,10,0,0,0,0,0,4
-"Matthew Perreault","NO",2009-07-28,"6.00",178,"D","Peterborough Petes",37,4,12,16,0.43,11,0,5,5,2,0,18
+"Matthew Perreault","NO",2009-07-28,"6.00",178,"D","Peterborough Petes",37,4,12,16,0.43,12,0,5,5,2,0,18
 "Kane Barch","YES",2009-03-13,"6.00",192,"C","London Knights",35,5,10,15,0.43,-4,2,0,2,1,0,37
 "Jesse Debruyn","YES",2009-02-03,"6.00",196,"D","Windsor Spitfires",37,3,12,15,0.41,0,2,8,10,1,0,21
 "Reid Hayes","YES",2009-07-16,"6.00",184,"RW","Ottawa 67's",35,6,8,14,0.4,-15,2,1,3,1,0,2
@@ -64,7 +64,7 @@
 "Oskar Konobelj","YES",2009-05-29,"6.04",192,"D","North Bay Battalion",27,2,6,8,0.3,7,0,0,0,0,0,48
 "Alexander Milojevic","YES",2009-09-05,"5.11",195,"C","Soo Greyhounds",32,5,2,7,0.22,-7,1,1,2,2,1,9
 "Jonas Gulbrandsen","NO",2008-10-14,"6.06",220,"C","Sarnia Sting",31,4,3,7,0.23,-12,0,0,0,0,0,29
-"Carter Kucher","NO",2008-12-14,"6.04",212,"D","Guelph Storm",31,3,4,7,0.23,1,0,0,0,1,0,66
+"Carter Kucher","NO",2008-12-14,"6.04",212,"D","Guelph Storm",32,3,4,7,0.22,0,0,0,0,1,0,66
 "Dante D'Andrea","YES",2009-01-22,"6.01",180,"D","Kingston Frontenacs",36,2,5,7,0.19,17,0,0,0,0,0,12
 "Jake Murray","NO",2009-02-26,"6.01",195,"C","Erie Otters",35,2,5,7,0.2,-18,0,0,0,0,0,49
 "Blake Munnings","NO",2009-01-23,"6.00",193,"LD","Niagara IceDogs",32,1,6,7,0.22,-7,0,0,0,0,0,32
@@ -98,7 +98,7 @@
 "Lucas DeMiglio","NO",2008-10-26,"6.00",165,"LW","Brampton Steelheads",28,2,0,2,0.07,-7,0,0,0,0,0,27
 "Adam Kelly","NO",2008-09-19,"6.00",185,"RW","Kingston Frontenacs",20,1,1,2,0.1,-9,0,0,0,0,0,2
 "A.J. Gladman","YES",2009-01-19,"6.06",225,"D","Erie Otters",25,0,2,2,0.08,-2,0,0,0,0,0,16
-"Hayden Martin","YES",2009-02-27,"6.01",185,"D","Guelph Storm",15,0,2,2,0.13,4,0,1,1,0,0,0
+"Hayden Martin","YES",2009-02-27,"6.01",185,"D","Guelph Storm",16,0,2,2,0.13,3,0,1,1,0,0,0
 "Logan Massimi","YES",2009-01-05,"6.00",174,"RD","Kitchener Rangers",17,0,2,2,0.12,-1,0,0,0,0,0,2
 "Rocco Olek","YES",2009-07-07,"6.03",190,"RW","Barrie Colts",22,0,2,2,0.09,-6,0,0,0,0,0,0
 "Drew Roscoe","NO",2009-03-05,"6.08",205,"D","Saginaw Spirit",19,1,0,1,0.05,1,0,0,0,0,0,13

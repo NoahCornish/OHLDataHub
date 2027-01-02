@@ -1,6 +1,6 @@
 "Name","BD","Pos","Team","GP","EVG","EVA","EVPTS","EVPTS/G","EVPTS%"
 "Owen Griffin",2007-04-08,"C","Guelph Storm",35,13,27,40,1.14,66
-"Ryan Roobroeck",2007-09-25,"LW","Guelph Storm",34,18,18,36,1.06,54
+"Ryan Roobroeck",2007-09-25,"LW","Guelph Storm",35,18,18,36,1.03,54
 "Landon Wright",2006-01-17,"RW","Kingston Frontenacs",38,16,20,36,0.95,84
 "Spencer Bowes",2007-09-19,"C","Ottawa 67's",35,21,12,33,0.94,70
 "Pierce Mbuyi",2008-04-17,"LW","Owen Sound Attack",35,12,21,33,0.94,69
@@ -8,9 +8,9 @@
 "Mclean Agrette",2007-11-23,"LW","Erie Otters",36,9,22,31,0.86,62
 "Cameron Arquette",2007-04-27,"LW","Kitchener Rangers",35,14,16,30,0.86,60
 "Michael Dec",2007-01-29,"RW","Erie Otters",33,13,17,30,0.91,62
-"Adam Levac",2008-06-27,"C","Peterborough Petes",33,14,15,29,0.88,74
 "Aleks Kulemin",2009-03-20,"C","Kingston Frontenacs",37,14,15,29,0.78,69
 "Reyth Smith",2007-07-27,"LW","Niagara IceDogs",32,15,13,28,0.88,74
+"Adam Levac",2008-06-27,"C","Peterborough Petes",33,13,15,28,0.85,72
 "Parker Vaughan",2008-03-06,"RW","Saginaw Spirit",34,13,15,28,0.82,74
 "Alex Misiak",2007-06-22,"LW","Kingston Frontenacs",36,12,15,27,0.75,63
 "Ethan Czata",2007-05-29,"C","Guelph Storm",33,10,17,27,0.82,75
@@ -169,7 +169,7 @@
 "Peter Green",2009-07-21,"D","Brampton Steelheads",36,1,11,12,0.33,63
 "Adrian Sgro",2010-03-15,"D","Sarnia Sting",32,7,4,11,0.34,79
 "Michael Tang",2009-04-15,"RW","Barrie Colts",38,6,5,11,0.29,58
-"Carson Cameron",2007-06-27,"D","Peterborough Petes",35,5,6,11,0.31,79
+"Carson Cameron",2007-06-27,"D","Peterborough Petes",36,5,6,11,0.31,79
 "Kohyn Eshkawkogan",2008-11-19,"D","Ottawa 67's",35,5,6,11,0.31,58
 "Norman Greene",2009-02-02,"RW","Sudbury Wolves",30,5,6,11,0.37,100
 "Owen DeGraff",2008-01-13,"RW","Brantford Bulldogs",34,5,6,11,0.32,79
@@ -232,7 +232,7 @@
 "Matej Stankoven",2008-02-28,"C","Brampton Steelheads",34,4,4,8,0.24,89
 "Nic Whitehead",2007-02-11,"C","Ottawa 67's",31,4,4,8,0.26,50
 "Sawyer Schmidt",2009-12-29,"C","Saginaw Spirit",34,4,4,8,0.24,89
-"Camron Hankai",2007-03-22,"D","Peterborough Petes",32,3,5,8,0.25,100
+"Camron Hankai",2007-03-22,"D","Peterborough Petes",33,3,5,8,0.24,100
 "Doman Szongoth",2008-06-08,"C","Soo Greyhounds",31,3,5,8,0.26,89
 "Julian Brown",2006-04-10,"D","Owen Sound Attack",36,3,5,8,0.22,89
 "Callum Croskery",2008-01-29,"D","Soo Greyhounds",33,2,6,8,0.24,67
@@ -248,7 +248,7 @@
 "Evan Passmore",2006-12-05,"D","Guelph Storm",38,4,3,7,0.18,88
 "Hudson Leenders",2009-02-01,"LW","Saginaw Spirit",32,4,3,7,0.22,88
 "Jonas Gulbrandsen",2008-10-14,"C","Sarnia Sting",31,4,3,7,0.23,100
-"Carter Kucher",2008-12-14,"D","Guelph Storm",31,3,4,7,0.23,100
+"Carter Kucher",2008-12-14,"D","Guelph Storm",32,3,4,7,0.22,100
 "Jacob Therrien",2006-02-08,"RW","Oshawa Generals",16,3,4,7,0.44,88
 "Jacob Xu",2008-03-13,"LD","Peterborough Petes",33,3,4,7,0.21,100
 "Lauchlan Whelan",2010-08-13,"C","Windsor Spitfires",34,3,4,7,0.21,100
@@ -367,7 +367,7 @@
 "Stepan Stejskal",2009-01-06,"LW","Niagara IceDogs",24,1,2,3,0.12,75
 "Teddy Spitznagel",2006-04-06,"LW","Ottawa 67's",26,1,2,3,0.12,100
 "Alex Carscadden",2008-01-13,"C","Guelph Storm",29,0,3,3,0.1,75
-"Braeden Van Gelder",2007-06-16,"D","Guelph Storm",23,0,3,3,0.13,100
+"Braeden Van Gelder",2007-06-16,"D","Guelph Storm",24,0,3,3,0.12,100
 "Christopher Weiss",2009-01-17,"D","Soo Greyhounds",23,0,3,3,0.13,100
 "Colin Kennedy",2010-03-10,"C","Erie Otters",27,0,3,3,0.11,50
 "Jacob Lukes",2009-05-22,"C","Kitchener Rangers",19,0,3,3,0.16,100
@@ -417,7 +417,7 @@
 "Colton Cribari",2010-04-10,"D","Erie Otters",8,0,1,1,0.12,100
 "Elijah Chavez",2008-09-15,"LW","Peterborough Petes",6,0,1,1,0.17,100
 "Evan Malkhassian",2007-08-29,"C","London Knights",6,0,1,1,0.17,100
-"Hayden Martin",2009-02-27,"D","Guelph Storm",15,0,1,1,0.07,50
+"Hayden Martin",2009-02-27,"D","Guelph Storm",16,0,1,1,0.06,50
 "Heath Bogart",2008-06-02,"D","Brantford Bulldogs",18,0,1,1,0.06,100
 "Ian Inskip",2009-02-05,"LW","Windsor Spitfires",12,0,1,1,0.08,100
 "Nasean Faria",2008-05-25,"D","Flint Firebirds",11,0,1,1,0.09,50
