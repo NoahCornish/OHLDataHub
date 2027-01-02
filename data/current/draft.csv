@@ -16,9 +16,9 @@
 "Tyler Hinde","YES",2009-06-23,"6.03",174,"C","Oshawa Generals",37,12,15,27,0.73,-1,1,2,3,0,0,11
 "Luca Santala","YES",2009-07-28,"6.03",195,"C","Kitchener Rangers",31,15,11,26,0.84,8,6,1,7,2,1,4
 "Brenner Lammens","NO",2009-09-13,"6.01",195,"C","Owen Sound Attack",36,12,14,26,0.72,-8,4,4,8,2,0,65
+"Jaakko Wycisk","NO",2009-03-16,"6.02",206,"C","Guelph Storm",36,10,14,24,0.67,7,0,5,5,2,0,12
 "Max Delisle","NO",2009-07-06,"6.01",184,"C","Owen Sound Attack",29,10,14,24,0.83,2,2,8,10,0,0,32
 "Max Brocklehurst","NO",2008-12-30,"5.09",170,"RW","Windsor Spitfires",37,6,18,24,0.65,4,3,3,6,0,0,23
-"Jaakko Wycisk","NO",2009-03-16,"6.02",206,"C","Guelph Storm",35,9,14,23,0.66,6,0,5,5,2,0,12
 "Dmitry Savin","YES",2009-04-14,"6.03",190,"C","North Bay Battalion",34,8,14,22,0.65,6,2,4,6,1,0,10
 "Jeremy Freeman","NO",2009-07-07,"5.09",178,"LW","Owen Sound Attack",31,8,14,22,0.71,-2,3,5,8,2,0,27
 "Keaton Ardagh","NO",2009-07-08,"6.00",163,"RW","Brampton Steelheads",31,11,9,20,0.65,-11,3,5,8,0,1,12
@@ -38,8 +38,8 @@
 "Aleksandr Sementsov","YES",2009-08-25,"5.10",180,"LW","Brantford Bulldogs",20,9,7,16,0.8,-3,5,2,7,1,0,9
 "Timo Kazda","NO",2008-10-04,"6.01",193,"RW","Guelph Storm",27,8,8,16,0.59,4,2,5,7,1,0,12
 "Parker Smith","YES",2009-04-17,"5.09",175,"LW","Sudbury Wolves",28,6,10,16,0.57,10,0,0,0,0,0,4
+"Matthew Perreault","NO",2009-07-28,"6.00",178,"D","Peterborough Petes",37,4,12,16,0.43,11,0,5,5,2,0,18
 "Kane Barch","YES",2009-03-13,"6.00",192,"C","London Knights",35,5,10,15,0.43,-4,2,0,2,1,0,37
-"Matthew Perreault","NO",2009-07-28,"6.00",178,"D","Peterborough Petes",36,4,11,15,0.42,11,0,5,5,2,0,18
 "Jesse Debruyn","YES",2009-02-03,"6.00",196,"D","Windsor Spitfires",37,3,12,15,0.41,0,2,8,10,1,0,21
 "Reid Hayes","YES",2009-07-16,"6.00",184,"RW","Ottawa 67's",35,6,8,14,0.4,-15,2,1,3,1,0,2
 "Matthew Henderson","NO",2009-03-20,"6.00",175,"D","Kingston Frontenacs",38,3,11,14,0.37,3,0,1,1,1,0,11
@@ -108,7 +108,7 @@
 "Braydon Sisco","YES",2009-01-15,"5.09",160,"RW","Sarnia Sting",6,0,1,1,0.17,2,0,0,0,0,0,2
 "Ian Inskip","YES",2009-02-05,"6.02",195,"LW","Windsor Spitfires",12,0,1,1,0.08,0,0,0,0,0,0,0
 "Chase Sewell","NO",2009-09-09,"6.05",201,"D","Sarnia Sting",20,0,0,0,0,-6,0,0,0,0,0,15
-"Ethan Cava","NO",2009-07-29,"6.05",167,"C","Oshawa Generals",1,0,0,0,0,0,0,0,0,0,0,2
+"Ethan Cava","NO",2009-07-29,"6.05",167,"C","Oshawa Generals",2,0,0,0,0,0,0,0,0,0,0,2
 "Evan Nicholson","YES",2009-04-01,"5.10",173,"LW","Kitchener Rangers",16,0,0,0,0,-1,0,0,0,0,0,7
 "Gleb Olkhovik","YES",2009-02-19,"6.03",195,"LW","Barrie Colts",7,0,0,0,0,-1,0,0,0,0,0,2
 "Nathan Hauad","NO",2008-09-23,"6.01",185,"RW","Brantford Bulldogs",11,0,0,0,0,-6,0,0,0,0,0,6
